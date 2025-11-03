@@ -1,0 +1,19 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: fa77131f-bd82-447f-bd11-e671da865f38
+  title: "DCEE_cam: Data Centre Energy Efficiency"
+  description: "A research project working to improve the efficiency of HPC and AI datacentres."
+  authors: 
+  - name: Joseph Garvey
+    affiliations:
+      - University of Cambridge
+    orcid: 0009-0000-8556-606X
+    email: jmg237@cam.ac.uk
+  github: https://github.com/dcee-cam/dcee-public
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
