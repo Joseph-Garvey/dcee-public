@@ -6,7 +6,7 @@ The turn of the 2010s saw a significant improvement in DC energy efficiency. Tra
 From 2007 to 2014, the adoption of easy and cost-effective measures resulted in PUE plumetting from 2.5 to 1.65. Since then, average PUEs have seen little improvement.
 
 However, these Industry-wide averages obscure the changes of the last decade. Despite obvious cost benefits to newer facilities, it has proven cost-prohibitive for legacy facilities (which make up enarly half of all currently operating facilities) to adopt technologies such as liquid cooling. Recent facilities have achieved PUEs of 1.3, whilst the best can achieve as low as 1.14 [@donnellanUptimeInstituteGlobal2024].
-
+ 
 ```{figure} img/pue_trend.png
 :name: fig-pue-trend
 :align: center

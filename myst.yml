@@ -12,6 +12,32 @@ project:
     email: jmg237@cam.ac.uk
   github: https://github.com/dcee-cam/dcee-public
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+
+    
+  toc:
+    - file: README.md
+    - file: docs/intro.md
+      title: Introduction
+    - file: docs/background.md
+      title: Background
+    - file: docs/heat-recovery.md
+      title: Heat Recovery in DCs
+    - file: docs/processor-modelling.md
+      title: Processor Modelling
+    - title: Technologies
+      children:
+        - file: docs/orc.md
+          title: Organic Rankine Cycles
+          children:
+            - file: docs/orc-model.ipynb
+              title: Open-source Model
+        -   file: docs/fuelcells.md
+            title: Fuel Cells
+        -   file: docs/teg.md
+            title: Thermoelectric Generators
+    - file: docs/economics.md
+      title: Economics
+    
 site:
   template: book-theme
   # options:

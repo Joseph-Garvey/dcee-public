@@ -1,6 +1,6 @@
 # Organic Rankine Cycles (ORCs)
 ## Background
-ORCs are broadly considered to be the most mature and technologically viable option for the conversion of low-grade waste-heat into electricity [@ebrahimiReviewDataCenter2021]. ORCs can exhibit 2nd law efficiencies of 50% at DC temperatures and have seen widespread use in other sectors since their introduction.
+ORCs are broadly considered to be the most mature and technologically viable option for the conversion of low-grade waste-heat into electricity [@ebrahimiReviewDataCenter2014]. ORCs can exhibit 2nd law efficiencies of 50% at DC temperatures and have seen widespread use in other sectors since their introduction.
 
 % flesh this section out
 % could cover some of the existing work

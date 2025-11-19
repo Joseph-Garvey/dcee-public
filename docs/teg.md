@@ -1,0 +1,7 @@
+# Thermoelectric Generators (TEGs)
+Whilst thermoelectric devices are most commonly operated as cooling devices, their use as generators offer a simpler alternative to waste-heat conversion, converting heat flux within the material to electrical energy via the Seebeck effect. TEGs have zero moving parts and are thus incredibly reliable. Yet, they have remained firmly within the laboratory instead of in the hands of DC operators, as their high cost and low efficiency makes the investment unjustifiable 
+
+% {{FIX CITATION to NEWKEEN AND GREEN ALLIANCE + EBRAHIMI?}. % 
+TEGs are characterised by a dimensionless figure of merit, ZT. Values of >1 are considered good, whilst values of 3-4 yield efficiencies competitive with other heat recovery technologies.
+
+At the time of Ebrahimi's review in 2014, the majority of TEGs had ZT values of ~1-2 and cost ~\$30/watt but miscellaneous advancements in material science showed promise. It was suggested for TEGs to pay for themselves in electricity produced, the price had to drop to $5/watt. TEGs rely both upon high temperatures (80-175℃) and large temperature differences (70℃) to operate. Hence they are most suited to capturing energy at the processor with close thermal coupling, or in highly-optimised liquid systems. In the time since, this has failed to materialise, as the majority of advances are occurring at higher temperatures [@fengLowtemperatureThermoelectricMaterials2024]. Nonetheless, TEGs have been included as a reference against which to compare ORCs.
