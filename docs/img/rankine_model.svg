@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" viewBox="0 0 363.73 254">
+  <!-- Generator: Adobe Illustrator 29.5.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 141)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5 {
+        isolation: isolate;
+      }
+
+      .st0, .st1, .st6, .st3, .st7, .st4, .st5 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .st0, .st1, .st7 {
+        font-size: 12px;
+      }
+
+      .st0, .st8, .st3, .st9, .st10, .st5 {
+        fill: #fff;
+      }
+
+      .st11 {
+        fill: none;
+      }
+
+      .st11, .st9 {
+        stroke-miterlimit: 10;
+        stroke-width: .5px;
+      }
+
+      .st11, .st9, .st10 {
+        stroke: #000;
+      }
+
+      .st6, .st3 {
+        font-size: 18px;
+      }
+
+      .st4, .st5 {
+        font-size: 10px;
+      }
+
+      .st10 {
+        stroke-miterlimit: 10;
+        stroke-width: .5px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2">
+    <rect class="st8" x="-31.67" y="-19.38" width="458.61" height="298.17"/>
+  </g>
+  <g id="Layer_1">
+    <sodipodi:namedview id="base" bordercolor="#666666" borderopacity="1.0" fit-margin-bottom="5" fit-margin-left="5" fit-margin-right="5" fit-margin-top="5" inkscape:bbox-nodes="true" inkscape:bbox-paths="false" inkscape:current-layer="layer1" inkscape:cx="474.72508" inkscape:cy="136.14794" inkscape:document-rotation="0" inkscape:document-units="mm" inkscape:guide-bbox="true" inkscape:object-paths="true" inkscape:pagecheckerboard="0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:snap-bbox="true" inkscape:snap-center="true" inkscape:snap-grids="true" inkscape:snap-intersection-paths="true" inkscape:snap-nodes="true" inkscape:snap-others="true" inkscape:snap-to-guides="false" inkscape:window-height="1017" inkscape:window-maximized="1" inkscape:window-width="1920" inkscape:window-x="-8" inkscape:window-y="-8" inkscape:zoom="1" pagecolor="#ffffff" showgrid="true" showguides="true">
+      <inkscape:grid id="grid835" dotted="true" enabled="true" originx="-77.932497" originy="-37.750037" spacingx="1" spacingy="1" type="xygrid" units="cm"/>
+    </sodipodi:namedview>
+    <g class="st2">
+      <text class="st0" transform="translate(46.73 125.18)"><tspan x="0" y="0">Pump</tspan></text>
+      <text class="st1" transform="translate(46.73 125.18)"><tspan x="0" y="0">Pump</tspan></text>
+      <text/>
+    </g>
+    <g class="st2">
+      <text class="st3" transform="translate(125.04 162.54)"><tspan x="0" y="0">1</tspan></text>
+      <text class="st6" transform="translate(125.04 162.54)"><tspan x="0" y="0">1</tspan></text>
+    </g>
+    <polygon class="st9" points="109.22 175.17 113.16 178.91 105.71 178.91 109.22 175.17"/>
+    <g class="st2">
+      <text class="st3" transform="translate(145.01 183.66)"><tspan x="0" y="0">0</tspan></text>
+      <text class="st6" transform="translate(145.01 183.66)"><tspan x="0" y="0">0</tspan></text>
+    </g>
+    <path class="st9" d="M104.89,147.74"/>
+    <path id="turbine" class="st9" d="M235.91,105.83v28.35l42.52,14.17v-56.69l-42.52,14.17h0Z" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <g id="pump">
+      <circle id="path4405-2-2" class="st10" cx="108.64" cy="120" r="21.93" transform="translate(-18.12 220.66) rotate(-86.3)"/>
+      <path id="path984-0-9-9-9-7-6-9-3" class="st9" d="M108.64,98.08l-21.93,21.93,21.93,21.93" inkscape:connector-curvature="0" sodipodi:nodetypes="ccc"/>
+    </g>
+    <path class="st9" d="M109.16,159.78"/>
+    <path class="st9" d="M109.03,141.93"/>
+    <path class="st9" d="M109.44,142.98"/>
+    <line class="st11" x1="109.22" y1="175.17" x2="109.03" y2="141.93"/>
+    <path class="st9" d="M188.63,191.77"/>
+    <g id="hx1" inkscape:groupmode="layer" inkscape:label="Ebene 1">
+      <path id="path984-0-9-9-9-7-6" class="st9" d="M188.63,14.56v24.54" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path1057-2-7-1-9" class="st9" d="M172.63,39.09v32.01h32.01v-32.01h-32.01Z" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+      <path id="path984-0-9-9-9-7-6-4" class="st9" d="M239.84,55.1" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-41" class="st9" d="M204.63,55.1" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-0-1-5-0-8-4-7-7-8" class="st9" d="M188.63,95.64v-24.54" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-4-1" class="st9" d="M137.42,55.1" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-4-11" class="st9" d="M172.63,55.1" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path4652-12-9-60-5-4-2-4" class="st9" d="M184.36,10.29l4.27,4.27,4.27-4.27h-8.54Z" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      <path id="path4652-12-9-60-5-4-2-4-6" class="st9" d="M184.36,95.64l4.27,4.27,4.27-4.27h-8.54Z" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      <g id="g1624-4-7-0-3-8-3" inkscape:export-xdpi="1012" inkscape:export-ydpi="1012">
+        <path id="path960-8-0-25-4-8-6-6-6" class="st9" d="M188.63,39.09l7.68,16h-15.36l7.68,16" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      </g>
+    </g>
+    <polyline class="st9" points="108.24 98.08 108.24 59.36 172.63 59.36"/>
+    <g class="st2">
+      <text class="st3" transform="translate(117.22 80.47)"><tspan x="0" y="0">2</tspan></text>
+      <text class="st6" transform="translate(117.22 80.47)"><tspan x="0" y="0">2</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st0" transform="translate(157.84 95.64)"><tspan x="0" y="0">to IT</tspan></text>
+    </g>
+    <path class="st9" d="M204.63,57.74h56.45v37.89l.05,1.78"/>
+    <g id="hx11" inkscape:groupmode="layer" inkscape:label="Ebene 1">
+      <path id="path984-0-9-9-9-7-61" class="st9" d="M189.95,139.76v24.54" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path1057-2-7-1-91" class="st9" d="M173.95,164.29v32.01h32.01v-32.01h-32.01Z" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+      <path id="path984-0-9-9-9-7-6-42" class="st9" d="M241.16,180.3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-43" class="st9" d="M205.96,180.3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-0-1-5-0-8-4-7-7-81" class="st9" d="M189.95,220.84v-24.54" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-4-12" class="st9" d="M138.74,180.3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path984-0-9-9-9-7-6-4-13" class="st9" d="M173.95,180.3" inkscape:connector-curvature="0" sodipodi:nodetypes="cc"/>
+      <path id="path4652-12-9-60-5-4-2-41" class="st9" d="M185.69,135.49l4.27,4.27,4.27-4.27h-8.54Z" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      <path id="path4652-12-9-60-5-4-2-4-61" class="st9" d="M185.69,220.84l4.27,4.27,4.27-4.27h-8.54Z" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      <g id="g1624-4-7-0-3-8-31" inkscape:export-xdpi="1012" inkscape:export-ydpi="1012">
+        <path id="path960-8-0-25-4-8-6-6-61" class="st9" d="M189.95,164.29l7.68,16h-15.36l7.68,16" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+      </g>
+    </g>
+    <polyline class="st9" points="109.44 178.91 109.44 188.41 173.95 188.41"/>
+    <polyline class="st9" points="205.96 188.41 261.14 188.41 261.14 142.59"/>
+    <g class="st2">
+      <text class="st0" transform="translate(41.36 180.3)"><tspan x="0" y="0">Cycle Closer</tspan></text>
+      <text class="st1" transform="translate(41.36 180.3)"><tspan x="0" y="0">Cycle Closer</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st3" transform="translate(244.56 77.58)"><tspan x="0" y="0">3</tspan></text>
+      <text class="st6" transform="translate(244.56 77.58)"><tspan x="0" y="0">3</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st3" transform="translate(241.16 177.04)"><tspan x="0" y="0">4</tspan></text>
+      <text class="st6" transform="translate(241.16 177.04)"><tspan x="0" y="0">4</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st0" transform="translate(205.96 208.57)"><tspan x="0" y="0">Condenser</tspan></text>
+      <text class="st1" transform="translate(205.96 208.57)"><tspan x="0" y="0">Condenser</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st0" transform="translate(284.9 154.92)"><tspan x="0" y="0">Turbine</tspan></text>
+      <text class="st1" transform="translate(284.9 154.92)"><tspan x="0" y="0">Turbine</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st5" transform="translate(163.48 129.71)"><tspan x="0" y="0">Coolant Inlet</tspan></text>
+      <text class="st4" transform="translate(163.48 129.71)"><tspan x="0" y="0">Coolant Inlet</tspan></text>
+    </g>
+    <g class="st2">
+      <text class="st5" transform="translate(158.06 234.08)"><tspan x="0" y="0">Coolant Outlet</tspan></text>
+      <text class="st4" transform="translate(158.64 234.19)"><tspan x="0" y="0">Coolant Outlet</tspan></text>
+    </g>
+    <line class="st11" x1="109.16" y1="159.78" x2="122.37" y2="158.55"/>
+    <path class="st9" d="M55.46-45.2"/>
+    <line class="st11" x1="108.64" y1="69.97" x2="115.77" y2="73.3"/>
+    <line class="st11" x1="261.09" y1="71.1" x2="254.37" y2="71.64"/>
+    <line class="st11" x1="261.14" y1="177.04" x2="253.78" y2="173.08"/>
+    <line class="st11" x1="137.17" y1="188.41" x2="143.04" y2="183.66"/>
+    <text class="st7" transform="translate(143.67 34.16)"><tspan x="0" y="0">from IT</tspan></text>
+    <text class="st7" transform="translate(158.42 99.91)"><tspan x="0" y="0">to IT</tspan></text>
+  </g>
+</svg>
